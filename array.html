@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Array</title>
+</head>
+<body>
+    <script>
+        
+        {
+            const name = ["Dony", "Yuli", "Handoko"];
+
+            // instance method array forEach
+            // looping
+            name.forEach((element, index) => {
+            console.info(`${index} : ${element}`);
+            });
+        }
+
+        {   
+            // array antrian / queue (first in first )
+            const queue = [];
+            queue.push("Dony");
+            queue.push("Yuli");
+            queue.push("Handoko");
+
+            console.info(queue.shift());
+            console.info(queue.shift());
+            console.info(queue.shift());
+
+            console.info(queue);
+
+        }
+
+        {   
+            // array stack / tumpukan (last in first )
+            const stack = [];
+            stack.push("Dony");
+            stack.push("Yuli");
+            stack.push("Handoko");
+
+            console.info(stack.pop());
+            console.info(stack.pop());
+            console.info(stack.pop());
+
+            console.info(stack);
+
+        }
+        {
+            // array search
+
+            const number = [1,2,3,4,5,1,2,3,4,5];
+
+            console.info(number.find(value => value > 3));
+            console.info(number.findIndex(value => value > 3));
+            console.info(number.includes(7));
+            console.info(number.indexOf(5));
+            console.info(number.lastIndexOf(5));
+
+        }
+       
+        {
+            // array filter
+            const numbers = [1,2,3,4,5,6,7,8,9,10];
+            const genap = numbers.filter(number => number % 2 === 0);
+            const ganjil = numbers.filter(number => number % 2 === 1);
+            console.info(genap);
+            console.info(ganjil);
+
+            const names = ["Amelia", "Fadila", "Mutia", "Anggraini"];
+            const result = names.filter(name => name.length >= 7);
+            console.info(result);
+        }
+
+        {
+            // array transform
+            const names = ["Dony", "Yuli", "Handoko"];
+            const namesUpper = names.map(value => value.toUpperCase());
+            console.info(namesUpper);
+            
+        }
+
+    </script>
+</body>
+</html>

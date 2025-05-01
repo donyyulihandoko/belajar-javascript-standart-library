@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Symbol</title>
+</head>
+<body>
+    <script>
+
+        {
+            // symbol 
+            
+            const firstName = Symbol("firstName");
+            const lastName = Symbol("lastName");
+
+            const person = {};
+
+            person[firstName] = "Dony";
+            person[lastName] = "Handoko";
+            console.info(person);
+
+            // console.info(firstName === lastName);
+        }
+
+        {
+            // symbol for
+            console.info(Symbol.for("firstName") === Symbol.for("firstName"));
+            
+            const person = {};
+            person[Symbol.for("firstName")] = "Dony";
+            person[Symbol.for("lastName")] = "Handoko";
+
+            console.info(person);
+            console.info(person[Symbol.for("firstName")]);
+            console.info(person[Symbol.for("lastName")]);
+
+
+        } 
+
+    </script>
+</body>
+</html>

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RegExp</title>
+</head>
+<body>
+    <script>
+        // {
+        //     // create regex
+        //     const regex1 = /[a]/;
+        //     const regex2 = new RegExp("Dony");
+        //     const regex3 = new RegExp(/Dony/);
+
+        // }
+        // {
+        //     // test regex
+        //     const name = "Dony Yuli Handoko";
+        //     const regex = new RegExp("Handoko");
+
+        //     const result = regex.exec(name);
+        //     console.info(result);
+
+        //     const test = regex.test(name);
+        //     console.info(test);
+        // }
+
+    
+        {
+            // regex modifier
+
+            const name = "Dony Yuli Handoko\nDony Damara\nHandoko Yuli";
+            const regex1 = /^dony/igm;
+            const regex2 = /yuli/ig;
+
+            let result;
+            while((result = regex1.exec(name)) !== null){
+                console.info(result);
+            }
+
+            while((result = regex2.exec(name)) !== null){
+                console.info(result);
+            }
+
+        }
+       
+
+
+    </script>
+</body>
+</html>
