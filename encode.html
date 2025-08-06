@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Encode</title>
+</head>
+<body>
+    <script>
+
+        {
+            // encodeUri dan decodeUri
+            const url = "http://www.coba.com/?name=Dony Yuli Handoko";
+            console.info(url);
+
+            const encoded = encodeURI(url);
+            console.info(encoded);
+            
+            const decoded = decodeURI(url);
+            console.info(decoded);
+
+
+        }
+
+        {
+            // encodeURIComponent dan dencodeURIComponent
+
+            const url = "http://www.coba.com=";
+            const value = "@Dony Yuli Handoko&";
+            console.info(url + value);
+
+            const encoded = encodeURIComponent(value);
+            console.info(url + encoded);
+
+            const decoded = decodeURIComponent(value);
+            console.info(url + decoded);
+        }
+
+    </script>
+</body>
+</html>
